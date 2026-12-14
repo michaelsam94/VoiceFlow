@@ -1,0 +1,1 @@
+First release of VoiceFlow: record voice memos and meetings, get summaries, tasks, expenses and events, with on-device or cloud AI processing.

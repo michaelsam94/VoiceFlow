@@ -1,0 +1,25 @@
+VoiceFlow turns what you say into organised notes. Record a quick memo or a whole meeting, and VoiceFlow pulls out the tasks, expenses, calendar events and key points for you, so nothing you said gets lost.
+
+Key features
+• Capture voice memos and meetings with one tap, with live dictation as you speak.
+• Get a clear summary with bullet points, decisions and tags for every note.
+• Turn spoken to-dos into a task list with priorities and due dates.
+• Log expenses just by saying them. Amounts, categories and currency are filled in for you.
+• Pick up dates and times you mention as calendar events.
+• Review all your spending in the Ledger and all your notes in the Notebook.
+• Play back the original recording any time.
+• Export your whole notebook as Markdown.
+
+Private by design
+Your notes, recordings and extracted items are stored on your phone. There is no account to create and no ads or tracking.
+Choose how notes are processed in Settings:
+• Smart Hybrid (default): processes on your phone with Gemini Nano when your device supports it, and uses Google's Gemini in the cloud only when it has to.
+• Strict Offline Shield: nothing leaves your phone.
+• Cloud First: uses Google's Gemini right away, which suits long meetings.
+
+Speech-to-text prefers your phone's offline recognition when it is available.
+
+Permissions
+VoiceFlow asks for the microphone only to record your notes. Internet access is used only when cloud processing is turned on.
+
+Questions or feedback: michael@softeratech.com

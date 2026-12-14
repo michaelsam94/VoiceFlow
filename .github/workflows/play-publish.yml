@@ -24,6 +24,10 @@ jobs:
           distribution: temurin
           java-version: "17"
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
       - name: Decode upload keystore
         run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/upload-key.jks"
 
@@ -35,7 +39,7 @@ jobs:
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: ./gradlew bundleRelease --no-daemon
 
-      - name: Upload to Google Play
+      - name: Upload app bundle
         uses: r0adkll/upload-google-play@v1
         with:
           serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
@@ -43,3 +47,15 @@ jobs:
           releaseFiles: app/build/outputs/bundle/release/app-release.aab
           track: ${{ inputs.track }}
           status: completed
+          whatsNewDirectory: playstore-submission/whatsnew
+
+      - name: Publish listing, graphics, privacy URL, and data safety
+        env:
+          PLAY_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          python -m pip install --quiet google-auth requests
+          printf '%s' "$PLAY_JSON" > "$RUNNER_TEMP/play-sa.json"
+          chmod 600 "$RUNNER_TEMP/play-sa.json"
+          python .github/scripts/publish_play_listing.py \
+            --credentials "$RUNNER_TEMP/play-sa.json" \
+            --submission playstore-submission
