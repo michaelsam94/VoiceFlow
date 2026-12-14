@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — VoiceFlow</title>
+<meta name="description" content="Privacy Policy for the VoiceFlow Android app by Michael.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>VoiceFlow</strong> (<code>com.michaelsam94.voiceflow</code>) · by Michael · Effective 14 December 2026</p>
+
+<p>This Privacy Policy explains how Michael ("we", "us") handles information when you use the VoiceFlow
+mobile application (the "App"). VoiceFlow is a local-first voice notebook: your notes are stored on your
+device, and we do not run our own servers or user accounts.</p>
+
+<h2>1. Information the App handles</h2>
+<table>
+<thead><tr><th>Data</th><th>Why it is used</th><th>Leaves your device?</th><th>Retention</th></tr></thead>
+<tbody>
+<tr><td>Microphone audio (voice recordings)</td><td>To record your voice memos and meetings</td><td>Stored on your device. Sent to Google's Gemini service only when a note is processed in the cloud and no text transcript is available (see section 3)</td><td>On your device until you delete the note or uninstall the App</td></tr>
+<tr><td>Transcripts of your speech</td><td>To turn your voice into text using your phone's built-in speech recognition (offline is preferred by default)</td><td>Sent to Google's Gemini service only when a note is processed in the cloud</td><td>On your device until you delete the note or uninstall the App</td></tr>
+<tr><td>Notes, summaries, tasks, calendar events and expenses extracted from your notes</td><td>Core App functionality</td><td>No — stored in a local database on your device</td><td>On your device until you delete them or uninstall the App</td></tr>
+<tr><td>App settings (AI routing mode, offline speech preference, default currency)</td><td>To remember your preferences</td><td>No</td><td>On your device until you uninstall the App</td></tr>
+<tr><td>App and device integrity tokens</td><td>Firebase App Check verifies that cloud AI requests come from the genuine App, to prevent abuse</td><td>Yes, to Google Firebase</td><td>Under Google's retention policies</td></tr>
+</tbody>
+</table>
+<p>The App asks for microphone access only when you start a recording, and you can revoke it at any time in
+Android Settings. The App contains no advertising, no analytics and no tracking SDKs, and we do not sell your information.</p>
+
+<h2>2. How information is used</h2>
+<ul>
+<li>To record, transcribe and organise your voice notes into summaries, tasks, events and expenses.</li>
+<li>To protect the App's cloud AI features from abuse (App Check).</li>
+</ul>
+
+<h2>3. On-device and cloud AI processing</h2>
+<p>VoiceFlow processes notes in one of three modes that you choose in <em>Settings → AI Engine &amp; Privacy</em>:</p>
+<ul>
+<li><strong>Smart Hybrid (Local-First)</strong> — the default. Notes are processed on your device with Gemini Nano when your phone supports it. If on-device processing is unavailable or fails, the note is sent to Google's Gemini model through Firebase AI Logic.</li>
+<li><strong>Strict Offline Shield</strong> — notes are never sent off your device. Notes that cannot be processed on-device are saved without AI processing.</li>
+<li><strong>Cloud First</strong> — notes are sent to Google's Gemini model through Firebase AI Logic.</li>
+</ul>
+<p>When a note is processed in the cloud, its transcript text (or, if there is no transcript, the audio recording)
+is sent over an encrypted connection to Google and processed under Google's terms for the Gemini API and Firebase.
+The structured result is returned to the App and stored only on your device. We do not keep a copy.</p>
+<p>Speech-to-text uses the speech recognition service installed on your phone (for example, Google's). The App asks it to work
+offline where possible. That service is operated by its provider under its own privacy policy.</p>
+
+<h2>4. Third-party services</h2>
+<table>
+<thead><tr><th>Service</th><th>Purpose</th><th>Privacy policy</th></tr></thead>
+<tbody>
+<tr><td>Firebase AI Logic / Gemini API (Google)</td><td>Cloud AI processing of notes, only in the modes described above</td><td><a href="https://firebase.google.com/support/privacy">Firebase privacy</a> · <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a></td></tr>
+<tr><td>Firebase App Check (Google)</td><td>Verifies requests come from the genuine App</td><td><a href="https://firebase.google.com/support/privacy">Firebase privacy</a></td></tr>
+<tr><td>Gemini Nano via Android AICore / ML Kit GenAI (Google)</td><td>On-device AI processing — data stays on your device</td><td><a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+<tr><td>Android speech recognition service (your device's provider)</td><td>Speech-to-text</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a> (if Google provides it on your device)</td></tr>
+</tbody>
+</table>
+
+<h2>5. Data retention and deletion</h2>
+<p>All notes, recordings and extracted items stay on your device until you delete them in the App or uninstall the App.
+Because we have no accounts or servers, we hold no copy of your notes and there is nothing for us to delete on your behalf.
+If you have Android backup turned on, Android may include App data in your device backup under your Google account's backup settings.
+You can export all your notes as Markdown from <em>Settings → Local Data &amp; Export</em>.</p>
+<p>Questions about data handled by Google's services can also be sent to us at
+<a href="mailto:michael@softeratech.com">michael@softeratech.com</a> and we will help where we can.</p>
+
+<h2>6. Security</h2>
+<p>Data sent to cloud services travels over encrypted connections (HTTPS/TLS). Data on your device is protected by
+Android's app sandbox. No method of transmission or storage is 100% secure.</p>
+
+<h2>7. Children's privacy</h2>
+<p>The App is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
+
+<h2>8. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR, UK GDPR, CCPA/CPRA or Egypt's Personal Data Protection
+Law No. 151 of 2020), you may have rights to access, correct or delete your data. Your notes are in your own control on your
+device. For anything else, contact us.</p>
+
+<h2>9. International transfers</h2>
+<p>We are based in Egypt. When cloud AI processing is used, Google may process data in other countries under its own safeguards.</p>
+
+<h2>10. Changes</h2>
+<p>We may update this policy. Changes are posted on this page with a new effective date, and significant changes
+will be announced in the App.</p>
+
+<h2>11. Contact</h2>
+<p>Michael — <a href="mailto:michael@softeratech.com">michael@softeratech.com</a></p>
+</main>
+</body>
+</html>
