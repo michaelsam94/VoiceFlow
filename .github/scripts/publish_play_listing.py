@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish the store listing, graphics, privacy policy URL, and Data safety form.
+"""Publish the store listing, graphics, and Data safety form.
 
 The workflow uploads the app bundle in a separate step. This script opens its
 own edit for the listing, then submits Data safety outside that edit.
@@ -100,9 +100,11 @@ def main():
             "defaultLanguage": default_language,
             "contactEmail": config["contactEmail"],
             "contactWebsite": config["contactWebsite"],
-            "privacyPolicyUrl": config["privacyPolicyUrl"],
         },
     )
+    privacy_url = config.get("privacyPolicyUrl")
+    if privacy_url:
+        print(f"privacy policy URL is set in Play Console, not by this API: {privacy_url}")
 
     store_listings = listings(submission)
     if default_language not in store_listings:

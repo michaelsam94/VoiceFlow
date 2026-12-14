@@ -49,7 +49,7 @@ jobs:
           status: completed
           whatsNewDirectory: playstore-submission/whatsnew
 
-      - name: Publish listing, graphics, privacy URL, and data safety
+      - name: Publish listing, graphics, and data safety
         env:
           PLAY_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
         run: |

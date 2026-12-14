@@ -45,7 +45,7 @@ GitHub Pages for this repo is case-sensitive. `.../voiceflow/...` returns 404. T
 `python3` validator: 0 errors, 0 warnings.
 
 ## 4. What you still do in Play Console
-The README, the release-APK workflow, and the Play workflow are on `main`. **Publish to Play** uploads the AAB and release notes, then the English and Arabic listing, the icon, the feature graphic, the six phone screenshots, the privacy policy URL, and the Data safety form. Do not upload the AAB or paste the listing by hand. A second run needs a higher `versionCode`.
+The README, the release-APK workflow, and the Play workflow are on `main`. **Publish to Play** uploads the AAB and release notes, then the English and Arabic listing, the icon, the feature graphic, the six phone screenshots, the contact email and website, and the Data safety form. Do not upload the AAB or paste the listing by hand. A second run needs a higher `versionCode`. The Play API has no privacy-policy field, so enter https://michaelsam94.github.io/VoiceFlow/privacy-policy.html once under App content → Privacy policy.
 1. Back up `my-upload-key.jks` and `upload-key.properties` somewhere outside this computer. Losing them blocks later updates. Play App Signing should stay on; Google holds the app signing key.
 2. In Firebase, add an Android app for `com.michaelsam94.voiceflow`, download a new `google-services.json`, and add the SHA-1 above to App Check and to any API key restriction.
 3. Create the Play app once → name VoiceFlow, English (United States), App, Free. Category Productivity.
