@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "InkVoice"
+rootProject.name = "VoiceFlow"
 
 include(":app")

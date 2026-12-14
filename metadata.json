@@ -1,5 +1,5 @@
 {
-  "name": "InkVoice",
+  "name": "VoiceFlow",
   "description": "Local-first voice notebook that turns spoken memos and meetings into structured expenses, tasks, events, and bullet summaries.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
