@@ -1,5 +1,5 @@
 # Play Store submission report — VoiceFlow
-Generated 14 Dec 2026 · package `com.michaelsam94.voiceflow` · versionCode 1 (1.0) · targetSdk 36 · minSdk 24
+Generated 14 Dec 2026 · package `com.michaelsam94.voiceflow` · versionCode 2 (1.0.1) · targetSdk 36 · minSdk 24
 
 ## Done by this run
 - Upload key: `/Users/michael/Desktop/VoiceFlow/my-upload-key.jks` — alias `upload`, valid until 1 May 2054. Passwords only in `/Users/michael/Desktop/VoiceFlow/upload-key.properties` (not copied here).
@@ -14,7 +14,7 @@ Generated 14 Dec 2026 · package `com.michaelsam94.voiceflow` · versionCode 1 (
 ## 1. Audit
 | Severity | Finding | Status |
 |---|---|---|
-| ✅ | targetSdk 36, versionCode 1, versionName 1.0. The audit script could not parse the Kotlin DSL, so `audit.json` shows nulls and a false “no signingConfig” error. `app/build.gradle.kts` has a release `signingConfig`, and the AAB verifies. | OK |
+| ✅ | targetSdk 36, versionCode 2, versionName 1.0.1. The audit script could not parse the Kotlin DSL, so `audit.json` shows nulls and a false “no signingConfig” error. `app/build.gradle.kts` has a release `signingConfig`, and the AAB verifies. | OK |
 | ✅ | Release build is not debuggable. No `.so` libraries in the project (the native-code warning is a false positive). | OK |
 | ✅ | `RECORD_AUDIO`, `INTERNET`, `ACCESS_NETWORK_STATE` only. No restricted Play permissions. | OK |
 | 🟠 WARN | R8 minification is off. The app works; the AAB is larger and there is no mapping.txt. | Optional |
